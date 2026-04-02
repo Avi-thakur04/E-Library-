@@ -1,0 +1,7 @@
+pom.xml
+**/pom.xml
+.vscode/
+application.properties
+*.log
+*.iml
+.idea/
